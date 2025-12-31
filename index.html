@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>☁️ 我的云盘</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="theme-toggle-container">
+    <button id="theme-toggle" class="theme-toggle-btn" title="切換深色/淺色模式">
+      <span class="icon-sun">☀️</span>
+      <span class="icon-moon">🌙</span>
+    </button>
+  </div>
+  <h1>☁️ 我的云盘</h1>
+  <p class="subtitle">点击文件即可预览或下载</p>
+  
+  <ul id="file-list" class="tree-root">
+    <li class="loading-text" style="text-align: center; padding: 20px;">📦 正在连接仓库...</li>
+  </ul>
+  
+  <p class="footer">更新时间: <span id="update-time"></span></p>
+
+  <!-- 预览弹窗 -->
+  <div id="preview-modal" class="modal">
+    <button class="close-btn">×</button>
+    <div id="preview-content" style="width: 90%; height: 80%; background: var(--modal-bg); border-radius: 8px; overflow: auto; display: flex; justify-content: center; align-items: center;">
+        <!-- 动态插入 iframe 或 img -->
+    </div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
